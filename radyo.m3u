@@ -671,6 +671,8 @@ https://27873.live.streamtheworld.com/METRO_FM128AAC.aac
 https://anadolu.liderhost.com.tr:10965/;
 #EXTINF:-1 tvg-id="r-mio-radio" group-title="RADYO",Mio Radio
 https://s2.myradiostream.com/13662/;?type=http
+#EXTINF:-1 tvg-id="r-mirac-fm" group-title="RADYO",Miraç FM
+https://anadolu.liderhost.com.tr:10942/;
 #EXTINF:-1 tvg-id="r-mix-a-mix-fm" group-title="RADYO",Mix A Mix FM
 https://radyo.yayin.com.tr:5998/stream/;
 #EXTINF:-1 tvg-id="r-moda-fm" group-title="RADYO",Moda FM
