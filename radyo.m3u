@@ -1263,6 +1263,8 @@ https://live.radyo.in/8006/stream
 https://yayin.radyotalya.com:9424/stream
 #EXTINF:-1 tvg-id="r-radyo-tatlises" group-title="RADYO",Radyo Tatlıses
 https://sslyayin.radyoyayini.com:7009/default
+#EXTINF:-1 tvg-id="r-radyo-tokat" group-title="RADYO",Radyo Tokat
+http://radyo.yayin.com.tr:5908/;
 #EXTINF:-1 tvg-id="r-radyo-trafik" group-title="RADYO",Radyo Trafik
 https://ssl4.radyotvonline.com/radyohome/radyotrafikhome.stream_aac/playlist.m3u8
 #EXTINF:-1 tvg-id="r-radyo-trafik-ankara" group-title="RADYO",Radyo Trafik Ankara
