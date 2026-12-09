@@ -1475,6 +1475,8 @@ https://radyo.yayin.com.tr:4312/stream
 https://icecasttgrt.ihlasdigitalassets.com/tgrtfm
 #EXTINF:-1 tvg-id="r-tiyatro-radyosu" group-title="RADYO",Tiyatro Radyosu
 https://anadolu.liderhost.com.tr:10885/;
+#EXTINF:-1 tvg-id="r-tokat-ozlem-fm" group-title="RADYO",Tokat Özlem FM
+http://yayin.turkiletisim.com.tr:1080/;
 #EXTINF:-1 tvg-id="r-tosya-cihan-fm" group-title="RADYO",Tosya Cihan FM
 http://radyo.yayin.com.tr:5942/;
 #EXTINF:-1 tvg-id="r-tourism-fm" group-title="RADYO",Tourism FM
