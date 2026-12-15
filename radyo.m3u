@@ -1359,6 +1359,8 @@ https://live.radyo.in/8066/stream
 https://ssl22.radyotelekom.com/8084/stream
 #EXTINF:-1 tvg-id="r-sembol-fm" group-title="RADYO",Sembol FM
 http://radyosembol.ozelip.com:8022/;
+#EXTINF:-1 tvg-id="r-sentepe-fm" group-title="RADYO",Sentepe FM
+https://ankara.ozelip.com/8004/stream
 #EXTINF:-1 tvg-id="r-serhat-fm" group-title="RADYO",Serhat FM
 http://yayin.serhatfm.com:9150/stream
 #EXTINF:-1 tvg-id="r-ses-fm" group-title="RADYO",Ses FM
