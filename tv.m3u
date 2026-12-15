@@ -43,6 +43,8 @@ https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
 https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
 #EXTINF:-1 tvg-id="t-teve2" group-title="ULUSAL KANALLAR",TEVE2
 http://live.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
+#EXTINF:-1 tvg-id="t-tabii-tv" group-title="ULUSAL KANALLAR",TABİİ TV
+https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8
 #EXTINF:-1 tvg-id="t-24-tv" tvg-logo="https://i.postimg.cc/d3rm3Dvg/20191109190807-24-TV-logosu.png" group-title="HABER KANALLARI",24 TV
 https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="t-ntv" tvg-logo="https://i.postimg.cc/rw8Cy8by/NTV-(Turkey)-logo-svg.webp" group-title="HABER KANALLARI",NTV
@@ -113,6 +115,12 @@ https://canli.kanalb.tr/hls/kanalb/index.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 #EXTINF:-1 tvg-id="t-ekoturk" group-title="HABER KANALLARI",EKOTÜRK
 https://cdn.ekoturk.net/hls/master.m3u8
+#EXTINF:-1 tvg-id="t-sozcu-tv" group-title="HABER KANALLARI",SÖZCÜ TV
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
+#EXTINF:-1 tvg-id="t-cnn-turk" group-title="HABER KANALLARI",CNN TÜRK
+http://85.117.61.84/cnnturk/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="t-krt-tv" group-title="HABER KANALLARI",KRT TV
+http://exchange.cdnrdn.com:9090/TR/krthd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-id="t-a-spor" tvg-logo="https://i.postimg.cc/xCrVRXnZ/logo.png" group-title="SPOR KANALLARI",A SPOR
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 #EXTINF:-1 tvg-id="t-trt-spor" tvg-logo="https://cdn-s.pr.trt.com.tr/trtspor/public/svg/logo-trtspor.svg" group-title="SPOR KANALLARI",TRT SPOR
@@ -405,6 +413,8 @@ https://agro.fatihdemirsoy.com:8181/memfs/efe70a0b-aea8-48f3-bfda-72fff7f48a7b_o
 https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7
 #EXTINF:-1 tvg-id="t-tlc" tvg-logo="https://i.ibb.co/Y7zcLZyy/3840px-TLCLogosvg.png" group-title="BELGESEL KANALLARI",TLC
 https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469
+#EXTINF:-1 tvg-id="t-tgrt-belgesel" group-title="BELGESEL KANALLARI",TGRT BELGESEL
+http://185.70.97.8:8096/bysid/51204
 #EXTINF:-1 tvg-id="t-kanal-12" tvg-logo="https://i.postimg.cc/QMjTMJFP/channels4-profile-removebg-preview.png" group-title="DİNİ KANALLAR",KANAL 12
 https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/chunks.m3u8
 #EXTINF:-1 tvg-id="t-diyanet-tv" tvg-logo="https://www.diyanet.tv/Diyanet-Theme/images/logo.png" group-title="DİNİ KANALLAR",DİYANET TV
@@ -499,3 +509,5 @@ https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="t-film-screen" group-title="SİNEMA KANALLARI",FILM SCREEN
 https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
+#EXTINF:-1 tvg-id="t-f-sinema" group-title="SİNEMA KANALLARI",F SİNEMA
+https://btc.zemmedya.online/hls/yayin/index.m3u8
