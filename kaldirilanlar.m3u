@@ -131,3 +131,59 @@ https://tjktv-live.tjk.org/tjktv2/tjktv2_360p.m3u8
 http://mmn.mypsx.net:1935/live/mmnhdradioturky/chunklist_w1571985729.m3u8
 #EXTINF:-1 tvg-id="r-play-dance-radio" group-title="RADYO" liste="radyo" kaldirilma="2026-11-23" calisti="",Play Dance Radio
 https://radyo1.radyo-dinle.tc/playdanceradio/stream
+#EXTINF:-1 tvg-id="t-karasu-tv" tvg-logo="https://karasu.tv/wp-content/uploads/2023/09/cropped-haber-karasu.png" group-title="HABER KANALLARI" liste="tv" kaldirilma="2026-12-15" calisti="",KARASU TV
+https://ip100.radyotelekomtv.com:3579/stream/play.m3u8
+#EXTINF:-1 tvg-id="t-kardes-tv" tvg-logo="https://i.postimg.cc/wvr7sPnF/In-Shot-20251020-120311849.png" group-title="AVRUPA KANALLARI" liste="tv" kaldirilma="2026-12-15" calisti="",KARDEŞ TV
+https://yayin30.haber100.com/live/kardestv/chunklist_w403767422.m3u8
+#EXTINF:-1 tvg-id="t-derin-tv" tvg-logo="https://i.postimg.cc/bNgfppj6/In-Shot-20260807-185610142.png" group-title="YEREL KANALLAR" liste="tv" kaldirilma="2026-12-15" calisti="",DERİN TV
+https://cdn1-derintv.yayin.com.tr/derintv/derintv/chunklist_w1486394141_b1796000.m3u8
+#EXTINF:-1 tvg-id="t-vrt" tvg-logo="https://i.postimg.cc/FzMMdGHy/In-Shot-20251120-194024645.png" group-title="MÜZİK KANALLARI" liste="tv" kaldirilma="2026-12-15" calisti="",VRT
+https://vrttv.ozelip.com:3278/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="t-konul-music" tvg-logo="https://i.postimg.cc/j59Gz90c/37923094-ico.png" group-title="AZERBAYCAN KANALLARI" liste="tv" kaldirilma="2026-12-15" calisti="",KÖNÜL MUSİC
+http://cdn4.yayin.com.tr/bakixebertv/video.m3u8
+#EXTINF:-1 tvg-id="t-neo-play" tvg-logo="https://i.postimg.cc/CKfJQCYB/In-Shot-20260814-114758114.png" group-title="AZERBAYCAN KANALLARI" liste="tv" kaldirilma="2026-12-15" calisti="",NEO PLAY
+https://a8.radyotelekom.com.tr:3800/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="r-alasehir-damar-fm" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Alaşehir Damar FM
+http://178.32.4.127:8358/
+#EXTINF:-1 tvg-id="r-art-fm-amasya" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Art FM - Amasya
+http://yayin1.canlitv.fun:8015/stream
+#EXTINF:-1 tvg-id="r-beyaz-medya" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Beyaz Medya
+http://radyo.yayin.com.tr:4012/;
+#EXTINF:-1 tvg-id="r-bizim-iller-radyo" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Bizim İller Radyo
+https://radyo.yayindakiler.com:4078/stream
+#EXTINF:-1 tvg-id="r-denizli-bizim-iller-radyo" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Denizli Bizim İller Radyo
+http://yayin.yayindakiler.com:4078/;
+#EXTINF:-1 tvg-id="r-ediz-fm" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Ediz FM
+https://edizfm.ozelip.com/8030/stream
+#EXTINF:-1 tvg-id="r-elbistan-yore-fm" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Elbistan Yöre FM
+https://ip.elbistanyorefm.com.tr:8022/;
+#EXTINF:-1 tvg-id="r-genc-ses-fm" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Genç Ses FM
+https://stream.turkiyeradyolari.com:8008/stream
+#EXTINF:-1 tvg-id="r-her-an-kur-an-her-an-mutluluk" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Her An Kur'an Her An Mutluluk
+https://radio.mihr.com/radio/8050/radio.mp3
+#EXTINF:-1 tvg-id="r-itu-klasik-music" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",İTÜ Klasik Music
+http://160.75.86.29:8088/stream/5/
+#EXTINF:-1 tvg-id="r-itu-radyosu-rock" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",İTÜ Radyosu Rock
+http://160.75.86.29:8088/stream/1/
+#EXTINF:-1 tvg-id="r-keyf-fm" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Keyf FM
+https://streamtr.turkiyeradyolari.com/15188/;
+#EXTINF:-1 tvg-id="r-malatya-internet-fm" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Malatya İnternet FM
+https://radyo1.radyo-dinle.tc:7033/;
+#EXTINF:-1 tvg-id="r-pazarcik-fm" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Pazarcık FM
+http://yayin.pazarcikfm.com:9090/;
+#EXTINF:-1 tvg-id="r-pazarcik-fm-2" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Pazarcık FM 2
+http://yayin.pazarcikfm.com/9092/;
+#EXTINF:-1 tvg-id="r-radyo-hakkin-sesi" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Radyo Hakkın Sesi
+https://radio.mihr.com/radio/8010/hakkinsesi
+#EXTINF:-1 tvg-id="r-radyo-hidayet-cagrisi" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Radyo Hidayet Çağrısı
+https://radio.mihr.com/radio/8000/radio.mp3
+#EXTINF:-1 tvg-id="r-radyo-imparator" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Radyo İmparator
+http://radyo.yayin.com.tr:4012/;stream.mp3
+#EXTINF:-1 tvg-id="r-radyo-otomobil" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Radyo Otomobil
+http://srv2.streaming-ingenierie.fr:8160/;
+#EXTINF:-1 tvg-id="r-radyo-yalova" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Radyo Yalova
+https://studio25.radiolize.com/radio/8200/radio.mp3
+#EXTINF:-1 tvg-id="r-sunn-fm" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Sunn FM
+https://anadolu.liderhost.com.tr:10881/;
+#EXTINF:-1 tvg-id="r-yurt-fm" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Yurt FM
+https://anadolu.liderhost.com.tr:10984/;

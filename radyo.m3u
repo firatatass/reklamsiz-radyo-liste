@@ -71,8 +71,6 @@ http://radyovetv.com:7051/;
 https://cdn3.akradyo.net/akracanli2/_definst_/livestream_aac/playlist.m3u8
 #EXTINF:-1 tvg-id="r-aktif-fm-izmir" group-title="RADYO",Aktif FM - İzmir
 http://77.223.142.225:9170/aktiffm
-#EXTINF:-1 tvg-id="r-alasehir-damar-fm" group-title="RADYO",Alaşehir Damar FM
-http://178.32.4.127:8358/
 #EXTINF:-1 tvg-id="r-alem-fm" group-title="RADYO",Alem FM
 http://scturkmedya.radyotvonline.com/stream/80/
 #EXTINF:-1 tvg-id="r-alparslan-fm" group-title="RADYO",Alparslan FM
@@ -111,8 +109,6 @@ http://www.arabeskinsesi.net:9958/;
 http://yayin.yayindakiler.com:4134/;
 #EXTINF:-1 tvg-id="r-arnavutkoy-fm" group-title="RADYO",Arnavutköy FM
 https://arnavut2.80.yayin.com.tr/;
-#EXTINF:-1 tvg-id="r-art-fm-amasya" group-title="RADYO",Art FM - Amasya
-http://yayin1.canlitv.fun:8015/stream
 #EXTINF:-1 tvg-id="r-ask-fm" group-title="RADYO",Aşk FM
 http://yayin.asymedya.com:8020/1;
 #EXTINF:-1 tvg-id="r-avrasya-turk" group-title="RADYO",Avrasya Türk
@@ -124,7 +120,7 @@ https://amed.ozelip.com/8040/;
 #EXTINF:-1 tvg-id="r-baba-radyo" group-title="RADYO",Baba Radyo
 http://37.247.100.100/best/babaradyo.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="r-baby-joy" group-title="RADYO",Baby Joy
-https://23623.live.streamtheworld.com/SC009_SO1AAC.aac?dist=https%3A%2F%2Fkarnaval.com%2Fradyolar%2Fbabyjoy&tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=300x250&gender=F&age=34_45&ses=AB&title=B%2CSM%2CEH&burst-time=15&sbmid=7cd2cdcf-161d-4c67-9e51-411cedc6bfe8
+https://playerservices.streamtheworld.com/api/livestream-redirect/SC009_SO1AAC.aac
 #EXTINF:-1 tvg-id="r-babyland" group-title="RADYO",Babyland
 https://moondigitaledge.radyotvonline.net/babyland/playlist.m3u8
 #EXTINF:-1 tvg-id="r-banko-fm" group-title="RADYO",Banko FM
@@ -153,8 +149,6 @@ https://wowza3.radyotvonline.com/best/bestkina.stream/playlist.m3u8
 https://wowza3.radyotvonline.com/best/bestgicir.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="r-best-slow" group-title="RADYO",Best Slow
 https://hepsibest.radyotvonline.net/bestslow
-#EXTINF:-1 tvg-id="r-beyaz-medya" group-title="RADYO",Beyaz Medya
-http://radyo.yayin.com.tr:4012/;
 #EXTINF:-1 tvg-id="r-beykent-radyo" group-title="RADYO",Beykent Radyo
 https://beykentfm.ozelip.com/8046/stream
 #EXTINF:-1 tvg-id="r-biga-fm" group-title="RADYO",Biga FM
@@ -165,8 +159,6 @@ http://bilecikfm.kesintisizyayin.com:9980/;
 https://ssl22.radyotelekom.com:8172/;
 #EXTINF:-1 tvg-id="r-bizim-fm-sile" group-title="RADYO",Bizim FM Şile
 https://stream.turkiyeradyolari.com/9300/stream?_t=1786859250066
-#EXTINF:-1 tvg-id="r-bizim-iller-radyo" group-title="RADYO",Bizim İller Radyo
-https://radyo.yayindakiler.com:4078/stream
 #EXTINF:-1 tvg-id="r-bloomberg-ht-radyo" group-title="RADYO",Bloomberg Ht Radyo
 https://ciner-live.ercdn.net/bloombergradyo/bloombergradyo_1.m3u8
 #EXTINF:-1 tvg-id="r-bolu-radyo-yanki" group-title="RADYO",Bolu Radyo Yanki
@@ -245,8 +237,6 @@ https://anadolu.liderhost.com.tr:10976/;
 https://yayin.radyodem.com:8000/stream/;
 #EXTINF:-1 tvg-id="r-deniz-fm-okey" group-title="RADYO",Deniz FM Okey
 https://radyoserver3.okeylisans.com/8264/;
-#EXTINF:-1 tvg-id="r-denizli-bizim-iller-radyo" group-title="RADYO",Denizli Bizim İller Radyo
-http://yayin.yayindakiler.com:4078/;
 #EXTINF:-1 tvg-id="r-deva-fm-oyun-havasi" group-title="RADYO",Deva FM Oyun Havası
 https://radyo.radyoimza.com/8034/stream
 #EXTINF:-1 tvg-id="r-dijital-radyo" group-title="RADYO",Dijital Radyo
@@ -293,8 +283,6 @@ https://stream.dodo.radio/dunyadansesler
 https://anadolu.liderhost.com.tr:10963/;
 #EXTINF:-1 tvg-id="r-easyland" group-title="RADYO",Easyland
 https://moondigitaledge.radyotvonline.net/easyland/playlist.m3u8
-#EXTINF:-1 tvg-id="r-ediz-fm" group-title="RADYO",Ediz FM
-https://edizfm.ozelip.com/8030/stream
 #EXTINF:-1 tvg-id="r-efsane-4-lu" group-title="RADYO",Efsane 4'lü
 http://37.247.98.8/stream/19/
 #EXTINF:-1 tvg-id="r-ege-havalari" group-title="RADYO",Ege Havaları
@@ -307,8 +295,6 @@ http://radyo.yayin.com.tr:8286/;
 https://radyo.arkacadde.org/4648/elbistankentfm.mp3
 #EXTINF:-1 tvg-id="r-elbistan-radyo-umut" group-title="RADYO",Elbistan Radyo Umut
 http://yayin.canliyayin.org:8892/;
-#EXTINF:-1 tvg-id="r-elbistan-yore-fm" group-title="RADYO",Elbistan Yöre FM
-https://ip.elbistanyorefm.com.tr:8022/;
 #EXTINF:-1 tvg-id="r-emek-radyo" group-title="RADYO",Emek Radyo
 http://yayin1.radyohizmeti.com:8585/;
 #EXTINF:-1 tvg-id="r-enderun-fm" group-title="RADYO",Enderun FM
@@ -385,8 +371,6 @@ https://anadolu.liderhost.com.tr/8090/;
 http://dijimedya.radyotvonline.net/gncradyo
 #EXTINF:-1 tvg-id="r-genc-radyo-konya" group-title="RADYO",Genç Radyo Konya
 http://yayin.turkhosted.com:6030/;
-#EXTINF:-1 tvg-id="r-genc-ses-fm" group-title="RADYO",Genç Ses FM
-https://stream.turkiyeradyolari.com:8008/stream
 #EXTINF:-1 tvg-id="r-general-fm" group-title="RADYO",General FM
 https://anadolu.liderhost.com.tr:10886/;
 #EXTINF:-1 tvg-id="r-gercek-radyo" group-title="RADYO",Gerçek Radyo
@@ -453,8 +437,6 @@ https://live.heartfm.com.tr/listen/heart_fm/128.aac
 http://wowza.radyogrup.com:4010/;
 #EXTINF:-1 tvg-id="r-hemdem-pop-radyo" group-title="RADYO",Hemdem Pop Radyo
 https://yayin.hemdemradyo.com/
-#EXTINF:-1 tvg-id="r-her-an-kur-an-her-an-mutluluk" group-title="RADYO",Her An Kur'an Her An Mutluluk
-https://radio.mihr.com/radio/8050/radio.mp3
 #EXTINF:-1 tvg-id="r-hit-fm" group-title="RADYO",Hit FM
 http://yayin.turkiletisim.com.tr:1094/;
 #EXTINF:-1 tvg-id="r-hits-radio-kenya" group-title="RADYO",Hits Radio Kenya
@@ -491,10 +473,6 @@ https://yayin.istanbulfm.com.tr/istanbulfm/slow/playlist.m3u8
 http://46.20.7.101/stream/267/;
 #EXTINF:-1 tvg-id="r-istanbul-un-sesi" group-title="RADYO",İstanbul'un Sesi
 https://yayin.radyomadyo.com:9180/stream
-#EXTINF:-1 tvg-id="r-itu-klasik-music" group-title="RADYO",İTÜ Klasik Music
-http://160.75.86.29:8088/stream/5/
-#EXTINF:-1 tvg-id="r-itu-radyosu-rock" group-title="RADYO",İTÜ Radyosu Rock
-http://160.75.86.29:8088/stream/1/
 #EXTINF:-1 tvg-id="r-jest-fm" group-title="RADYO",Jest FM
 http://stream.turkiyeradyolari.com:8098/
 #EXTINF:-1 tvg-id="r-joy-fm" group-title="RADYO",Joy FM
@@ -549,8 +527,6 @@ https://anadolu.liderhost.com.tr:10906/;
 https://anadolu.liderhost.com.tr/8164/stream
 #EXTINF:-1 tvg-id="r-keskin-fm" group-title="RADYO",Keskin FM
 http://www.keskinfm.com:1021/;
-#EXTINF:-1 tvg-id="r-keyf-fm" group-title="RADYO",Keyf FM
-https://streamtr.turkiyeradyolari.com/15188/;
 #EXTINF:-1 tvg-id="r-kiss-speed-up" group-title="RADYO",Kiss Speed Up
 https://dijimedya.radyotvonline.net/speedup
 #EXTINF:-1 tvg-id="r-kissturk" group-title="RADYO",KissTürk
@@ -623,8 +599,6 @@ https://loopsdeep.ozelip.com/7806/stream
 http://yayin1.yayindakiler.com:3032/;
 #EXTINF:-1 tvg-id="r-makam-radyo" group-title="RADYO",Makam Radyo
 https://playerservices.streamtheworld.com/api/livestream-redirect/MAKAM128AAC.aac
-#EXTINF:-1 tvg-id="r-malatya-internet-fm" group-title="RADYO",Malatya İnternet FM
-https://radyo1.radyo-dinle.tc:7033/;
 #EXTINF:-1 tvg-id="r-manisa-radyo-hiras" group-title="RADYO",Manisa Radyo Hiraş
 https://radyo.wlsrv.com:9082/;
 #EXTINF:-1 tvg-id="r-maras-sultan-radyo" group-title="RADYO",Maraş Sultan Radyo
@@ -761,10 +735,6 @@ http://shoutcast.radyogrup.com:1020/;
 https://ssldyg.radyotvonline.com/live/palbesk.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="r-park-fm" group-title="RADYO",Park FM
 http://yayin.netradyom.com:8050/parkfm/;
-#EXTINF:-1 tvg-id="r-pazarcik-fm" group-title="RADYO",Pazarcık FM
-http://yayin.pazarcikfm.com:9090/;
-#EXTINF:-1 tvg-id="r-pazarcik-fm-2" group-title="RADYO",Pazarcık FM 2
-http://yayin.pazarcikfm.com/9092/;
 #EXTINF:-1 tvg-id="r-pazarcik-fm-3" group-title="RADYO",Pazarcık FM 3
 https://anadolu.liderhost.com.tr/9094/stream
 #EXTINF:-1 tvg-id="r-piramit-fm" group-title="RADYO",Piramit FM
@@ -1089,22 +1059,16 @@ https://anadolu.liderhost.com.tr:10967/;
 http://radyogunbati.ozelip.com:9890/;
 #EXTINF:-1 tvg-id="r-radyo-gunebakan-trakya-uni" group-title="RADYO",Radyo Günebakan (Trakya Üni.)
 https://listen.powerapp.com.tr/radyogunebakan/mpeg/icecast.audio
-#EXTINF:-1 tvg-id="r-radyo-hakkin-sesi" group-title="RADYO",Radyo Hakkın Sesi
-https://radio.mihr.com/radio/8010/hakkinsesi
 #EXTINF:-1 tvg-id="r-radyo-hatim" group-title="RADYO",Radyo Hatim
 https://anadolu.liderhost.com.tr:10998/;
 #EXTINF:-1 tvg-id="r-radyo-havalari" group-title="RADYO",Radyo Havaları
 http://37.247.98.8/stream/30/
 #EXTINF:-1 tvg-id="r-radyo-hayat" group-title="RADYO",Radyo Hayat
 http://live4.radyotvonline.com:9450/
-#EXTINF:-1 tvg-id="r-radyo-hidayet-cagrisi" group-title="RADYO",Radyo Hidayet Çağrısı
-https://radio.mihr.com/radio/8000/radio.mp3
 #EXTINF:-1 tvg-id="r-radyo-hilton" group-title="RADYO",Radyo Hilton
 https://radyo1.radyo-dinle.tc:7001/;
 #EXTINF:-1 tvg-id="r-radyo-ilahi" group-title="RADYO",Radyo İlahi
 https://anadolu.liderhost.com.tr:10994/;
-#EXTINF:-1 tvg-id="r-radyo-imparator" group-title="RADYO",Radyo İmparator
-http://radyo.yayin.com.tr:4012/;stream.mp3
 #EXTINF:-1 tvg-id="r-radyo-imza" group-title="RADYO",Radyo İmza
 https://radyo.radyoimza.com:8016/
 #EXTINF:-1 tvg-id="r-radyo-istanbul" group-title="RADYO",Radyo İstanbul
@@ -1142,7 +1106,7 @@ https://sslyayin.netyayin.net/radyoktu/stream/;type=mp3
 #EXTINF:-1 tvg-id="r-radyo-kultur" group-title="RADYO",Radyo Kültür
 https://radyo-canliyayin.kultur.k12.tr/BST/RadyoKulturCanliYayini
 #EXTINF:-1 tvg-id="r-radyo-kulup-95-5" group-title="RADYO",Radyo Kulüp 95.5
-https://cdn-radyokulup.yayin.com.tr/radyokulup/radyokulup/playlist.m3u8
+https://radyokulup.cdn-yayin.tr/radyokulup/index.m3u8
 #EXTINF:-1 tvg-id="r-radyo-kuran" group-title="RADYO",Radyo Kuran
 https://anadolu.liderhost.com.tr:10995/;
 #EXTINF:-1 tvg-id="r-radyo-light" group-title="RADYO",Radyo Light
@@ -1209,8 +1173,6 @@ http://stream.radyoodtu.com.tr/rock;
 https://anadolu.liderhost.com.tr:10960/;
 #EXTINF:-1 tvg-id="r-radyo-orjinal" group-title="RADYO",Radyo Orjinal
 https://anadolu.liderhost.com.tr:10938/;
-#EXTINF:-1 tvg-id="r-radyo-otomobil" group-title="RADYO",Radyo Otomobil
-http://srv2.streaming-ingenierie.fr:8160/;
 #EXTINF:-1 tvg-id="r-radyo-ozu-ozyegin-uni" group-title="RADYO",Radyo Özü (Özyeğin Üni.)
 https://s5.radio.co/s3ab6bdcb9/listen
 #EXTINF:-1 tvg-id="r-radyo-pause" group-title="RADYO",Radyo Pause
@@ -1337,8 +1299,6 @@ http://voyagewmp.radyotvonline.com/;
 https://ssldyg.radyotvonline.com/pozitif/smil:voyage.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="r-radyo-yakamoz" group-title="RADYO",Radyo Yakamoz
 http://live4.radyotvonline.com:6570/;
-#EXTINF:-1 tvg-id="r-radyo-yalova" group-title="RADYO",Radyo Yalova
-https://studio25.radiolize.com/radio/8200/radio.mp3
 #EXTINF:-1 tvg-id="r-radyo-yaren" group-title="RADYO",Radyo Yaren
 https://sslyayin.radyoyayini.com:7097/stream
 #EXTINF:-1 tvg-id="r-radyo-yuksel" group-title="RADYO",Radyo Yüksel
@@ -1358,7 +1318,7 @@ https://moondigitalmaster.radyotvonline.net/relaxhome/playlist.m3u8
 #EXTINF:-1 tvg-id="r-replay-news-haber-radyosu" group-title="RADYO",Replay News - Haber Radyosu
 https://replaynewstr.ice.infomaniak.ch/replaynewstr-128.mp3
 #EXTINF:-1 tvg-id="r-retro-turk" group-title="RADYO",Retro Turk
-https://28553.live.streamtheworld.com/RETROTURK128AAC.aac
+https://playerservices.streamtheworld.com/api/livestream-redirect/RETROTURK128AAC.aac
 #EXTINF:-1 tvg-id="r-retro-turk-2" group-title="RADYO",Retro Turk 2
 https://playerservices.streamtheworld.com/api/livestream-redirect/RETROTURK_SC/;
 #EXTINF:-1 tvg-id="r-ribat-fm" group-title="RADYO",Ribat FM
@@ -1449,8 +1409,6 @@ https://moondigitaledge.radyotvonline.net/standartfm/playlist.m3u8
 https://anadolu.liderhost.com.tr/9078/stream
 #EXTINF:-1 tvg-id="r-st-endustri-radyo" group-title="RADYO",ST Endüstri Radyo
 https://endustriradyo.radyotvonline.net/endustriradyo
-#EXTINF:-1 tvg-id="r-sunn-fm" group-title="RADYO",Sunn FM
-https://anadolu.liderhost.com.tr:10881/;
 #EXTINF:-1 tvg-id="r-super-fm" group-title="RADYO",Super FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC
 #EXTINF:-1 tvg-id="r-safak-radyo" group-title="RADYO",Şafak Radyo
@@ -1593,8 +1551,6 @@ https://ssl123.ozelip.com/8046/stream
 https://sslyayin.netyayin.net:10921/stream
 #EXTINF:-1 tvg-id="r-yon-radyo" group-title="RADYO",Yön Radyo
 https://stream.radyolarburada.com:8020/;
-#EXTINF:-1 tvg-id="r-yurt-fm" group-title="RADYO",Yurt FM
-https://anadolu.liderhost.com.tr:10984/;
 #EXTINF:-1 tvg-id="r-zen-chopper" group-title="RADYO",Zen Chopper
 https://anadolu.liderhost.com.tr:10877/;
 #EXTINF:-1 tvg-id="r-zen-nostalji" group-title="RADYO",Zen Nostalji
