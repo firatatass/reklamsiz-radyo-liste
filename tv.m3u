@@ -26,9 +26,9 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
 #EXTINF:-1 tvg-id="t-beyaz-tv" tvg-logo="https://i.postimg.cc/Hx0FGv5V/Beyaz-tv-tr.webp" group-title="ULUSAL KANALLAR",BEYAZ TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_360p.m3u8
 #EXTINF:-1 tvg-id="t-360" tvg-logo="https://i.postimg.cc/gcD1N5mX/360-tr.webp" group-title="ULUSAL KANALLAR",360
-https://turkmedya-live.ercdn.net/tv360/tv360_360p.m3u8
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="t-tv4" tvg-logo="https://i.postimg.cc/htJw4txs/20250809846224.png" group-title="ULUSAL KANALLAR",TV4
-https://turkmedya-live.ercdn.net/tv4/tv4_360p.m3u8
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="t-tv2" tvg-logo="https://i.postimg.cc/W4gHrY57/Tv2-logo-(2026).png" group-title="ULUSAL KANALLAR",TV2
 https://live.duhnet.tv/S2/HLS_LIVE/teve2np/track_4_1000/playlist.m3u8
 #EXTINF:-1 tvg-id="t-tyt-turk" tvg-logo="https://i.postimg.cc/2jPJ3d2z/16146-removebg-preview.png" group-title="ULUSAL KANALLAR",TYT TÜRK
@@ -128,7 +128,7 @@ https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8
 #EXTINF:-1 tvg-id="t-tjk-tv" tvg-logo="https://i.ibb.co/s9wjrBVj/images-2.jpg" group-title="SPOR KANALLARI",TJK TV
 https://tjktv-live.tjk.org/tjktv.m3u8
 #EXTINF:-1 tvg-id="t-nt-spor" tvg-logo="https://i.postimg.cc/wvwkzJ6J/16466-removebg-preview.png" group-title="SPOR KANALLARI",NT SPOR
-https://cdn-gzcspor.yayin.com.tr/gzcspor/gzcspor/chunklist_w1438643696.m3u8
+https://gzcspor.cdn-yayin.tr/gzcspor/index.m3u8
 #EXTINF:-1 tvg-id="t-euro-d" tvg-logo="https://i.postimg.cc/L53YGPmM/logo-v5.png" group-title="AVRUPA KANALLARI",EURO D
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 #EXTINF:-1 tvg-id="t-trt-turk" tvg-logo="https://i.postimg.cc/j2xdwFrb/TRT-Turk-logosu.png" group-title="AVRUPA KANALLARI",TRT TÜRK
