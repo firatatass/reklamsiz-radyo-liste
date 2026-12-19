@@ -437,6 +437,8 @@ https://live.heartfm.com.tr/listen/heart_fm/128.aac
 http://wowza.radyogrup.com:4010/;
 #EXTINF:-1 tvg-id="r-hemdem-pop-radyo" group-title="RADYO",Hemdem Pop Radyo
 https://yayin.hemdemradyo.com/
+#EXTINF:-1 tvg-id="r-her-an-kur-an-her-an-mutluluk" group-title="RADYO",Her An Kur'an Her An Mutluluk
+https://radio.mihr.com/radio/8050/radio.mp3
 #EXTINF:-1 tvg-id="r-hit-fm" group-title="RADYO",Hit FM
 http://yayin.turkiletisim.com.tr:1094/;
 #EXTINF:-1 tvg-id="r-hits-radio-kenya" group-title="RADYO",Hits Radio Kenya
@@ -1053,12 +1055,16 @@ https://ssl22.radyotelekom.com/8174/stream
 http://radyogunbati.ozelip.com:9890/;
 #EXTINF:-1 tvg-id="r-radyo-gunebakan-trakya-uni" group-title="RADYO",Radyo Günebakan (Trakya Üni.)
 https://listen.powerapp.com.tr/radyogunebakan/mpeg/icecast.audio
+#EXTINF:-1 tvg-id="r-radyo-hakkin-sesi" group-title="RADYO",Radyo Hakkın Sesi
+https://radio.mihr.com/radio/8010/hakkinsesi
 #EXTINF:-1 tvg-id="r-radyo-hatim" group-title="RADYO",Radyo Hatim
 https://anadolu.liderhost.com.tr:10998/;
 #EXTINF:-1 tvg-id="r-radyo-havalari" group-title="RADYO",Radyo Havaları
 http://37.247.98.8/stream/30/
 #EXTINF:-1 tvg-id="r-radyo-hayat" group-title="RADYO",Radyo Hayat
 http://live4.radyotvonline.com:9450/
+#EXTINF:-1 tvg-id="r-radyo-hidayet-cagrisi" group-title="RADYO",Radyo Hidayet Çağrısı
+https://radio.mihr.com/radio/8000/radio.mp3
 #EXTINF:-1 tvg-id="r-radyo-hilton" group-title="RADYO",Radyo Hilton
 https://radyo1.radyo-dinle.tc:7001/;
 #EXTINF:-1 tvg-id="r-radyo-ilahi" group-title="RADYO",Radyo İlahi
