@@ -191,3 +191,13 @@ http://radyomgm.canliyayinda.com/;
 http://radyopiryolu.canliyayinda.com:8165/
 #EXTINF:-1 tvg-id="r-radyo-gozde-fm" group-title="RADYO" liste="radyo" kaldirilma="2026-12-18" calisti="",Radyo Gözde FM
 https://gozdefm.80.yayin.com.tr/;
+#EXTINF:-1 tvg-id="r-gercek-radyo" group-title="RADYO" liste="radyo" kaldirilma="2026-12-19" calisti="",Gerçek Radyo
+https://yayin.radyomadyo.com:9590/stream
+#EXTINF:-1 tvg-id="r-hatay-tempo-fm" group-title="RADYO" liste="radyo" kaldirilma="2026-12-19" calisti="",Hatay Tempo FM
+https://sslyayin.netyayin.net:1215/stream
+#EXTINF:-1 tvg-id="r-meteorolojinin-sesi" group-title="RADYO" liste="radyo" kaldirilma="2026-12-19" calisti="",Meteorolojinin Sesi
+http://radyomgm.canliyayinda.com/;
+#EXTINF:-1 tvg-id="r-radyo-kultur" group-title="RADYO" liste="radyo" kaldirilma="2026-12-19" calisti="",Radyo Kültür
+https://radyo-canliyayin.kultur.k12.tr/BST/RadyoKulturCanliYayini
+#EXTINF:-1 tvg-id="r-tempo-radyo-hatay" group-title="RADYO" liste="radyo" kaldirilma="2026-12-19" calisti="",Tempo Radyo Hatay
+https://sslyayin.netyayin.net/tempo/stream

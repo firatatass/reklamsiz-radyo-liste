@@ -377,8 +377,6 @@ http://dijimedya.radyotvonline.net/gncradyo
 http://yayin.turkhosted.com:6030/;
 #EXTINF:-1 tvg-id="r-general-fm" group-title="RADYO",General FM
 https://anadolu.liderhost.com.tr:10886/;
-#EXTINF:-1 tvg-id="r-gercek-radyo" group-title="RADYO",Gerçek Radyo
-https://yayin.radyomadyo.com:9590/stream
 #EXTINF:-1 tvg-id="r-gimsa-radyo" group-title="RADYO",Gimsa Radyo
 http://yayin1.canliyayin.org:9482/stream
 #EXTINF:-1 tvg-id="r-goksun-fm" group-title="RADYO",Göksun FM
@@ -423,8 +421,6 @@ https://radyoserver1.okeylisans.com:14000/9670/;
 http://yayin.netyayin.net:7077/;
 #EXTINF:-1 tvg-id="r-hatay-super-show-radyo" group-title="RADYO",Hatay Süper Show Radyo
 http://yayin.netyayin.net:6065/;
-#EXTINF:-1 tvg-id="r-hatay-tempo-fm" group-title="RADYO",Hatay Tempo FM
-https://sslyayin.netyayin.net:1215/stream
 #EXTINF:-1 tvg-id="r-havin-fm" group-title="RADYO",Havin FM
 http://yayin6.radyohizmeti.com:7050/;stream.mp3
 #EXTINF:-1 tvg-id="r-hayal-fm" group-title="RADYO",Hayal FM
@@ -641,8 +637,6 @@ http://uydu.radyotvyayini.com:8016/;
 https://radyo.mersin.edu.tr/meu
 #EXTINF:-1 tvg-id="r-mesaj-fm" group-title="RADYO",Mesaj FM
 https://sslyayin.netyayin.net/mesajfm/stream
-#EXTINF:-1 tvg-id="r-meteorolojinin-sesi" group-title="RADYO",Meteorolojinin Sesi
-http://radyomgm.canliyayinda.com/;
 #EXTINF:-1 tvg-id="r-metro-fm" group-title="RADYO",Metro FM
 https://27873.live.streamtheworld.com/METRO_FM128AAC.aac
 #EXTINF:-1 tvg-id="r-mezopotamya-radyo" group-title="RADYO",Mezopotamya Radyo
@@ -914,7 +908,7 @@ https://canli-radyoa.anadolu.edu.tr/Radyo_A_MP3
 #EXTINF:-1 tvg-id="r-radyo-active" group-title="RADYO",Radyo Active
 http://yayin1.yayindakiler.com:3164/;
 #EXTINF:-1 tvg-id="r-radyo-ahenk" group-title="RADYO",Radyo Ahenk
-https://yayin.radyomadyo.com:8014/stream
+https://live.radyositesihazir.com/8088/stream
 #EXTINF:-1 tvg-id="r-radyo-akdeniz-antalya" group-title="RADYO",Radyo Akdeniz Antalya
 https://yayin.radyoakdeniz.com/9470/stream?
 #EXTINF:-1 tvg-id="r-radyo-akustikland" group-title="RADYO",Radyo Akustikland
@@ -1103,8 +1097,6 @@ https://radyo.aku.edu.tr/radyo
 https://radyo2.ksu.edu.tr:8443/live
 #EXTINF:-1 tvg-id="r-radyo-ktu" group-title="RADYO",Radyo KTÜ
 https://sslyayin.netyayin.net/radyoktu/stream/;type=mp3
-#EXTINF:-1 tvg-id="r-radyo-kultur" group-title="RADYO",Radyo Kültür
-https://radyo-canliyayin.kultur.k12.tr/BST/RadyoKulturCanliYayini
 #EXTINF:-1 tvg-id="r-radyo-kulup-95-5" group-title="RADYO",Radyo Kulüp 95.5
 https://radyokulup.cdn-yayin.tr/radyokulup/index.m3u8
 #EXTINF:-1 tvg-id="r-radyo-kuran" group-title="RADYO",Radyo Kuran
@@ -1429,8 +1421,6 @@ http://yayin2.yayindakiler.com:4174/;
 http://radyo.yayin.com.tr:5940/stream
 #EXTINF:-1 tvg-id="r-tempo-fm-nigde" group-title="RADYO",Tempo FM Niğde
 https://radyoserver1.okeylisans.com:8082//;
-#EXTINF:-1 tvg-id="r-tempo-radyo-hatay" group-title="RADYO",Tempo Radyo Hatay
-https://sslyayin.netyayin.net/tempo/stream
 #EXTINF:-1 tvg-id="r-tempo-radyo-soke" group-title="RADYO",Tempo Radyo Söke
 https://radyo.yayin.com.tr:4312/stream
 #EXTINF:-1 tvg-id="r-tgrt-fm" group-title="RADYO",TGRT FM
