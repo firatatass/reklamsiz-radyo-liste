@@ -421,6 +421,8 @@ https://radyoserver1.okeylisans.com:14000/9670/;
 http://yayin.netyayin.net:7077/;
 #EXTINF:-1 tvg-id="r-hatay-super-show-radyo" group-title="RADYO",Hatay Süper Show Radyo
 http://yayin.netyayin.net:6065/;
+#EXTINF:-1 tvg-id="r-hatay-tempo-fm" group-title="RADYO",Hatay Tempo FM
+https://sslyayin.netyayin.net:1215/stream
 #EXTINF:-1 tvg-id="r-havin-fm" group-title="RADYO",Havin FM
 http://yayin6.radyohizmeti.com:7050/;stream.mp3
 #EXTINF:-1 tvg-id="r-hayal-fm" group-title="RADYO",Hayal FM
@@ -1427,6 +1429,8 @@ http://yayin2.yayindakiler.com:4174/;
 http://radyo.yayin.com.tr:5940/stream
 #EXTINF:-1 tvg-id="r-tempo-fm-nigde" group-title="RADYO",Tempo FM Niğde
 https://radyoserver1.okeylisans.com:8082//;
+#EXTINF:-1 tvg-id="r-tempo-radyo-hatay" group-title="RADYO",Tempo Radyo Hatay
+https://sslyayin.netyayin.net/tempo/stream
 #EXTINF:-1 tvg-id="r-tempo-radyo-soke" group-title="RADYO",Tempo Radyo Söke
 https://radyo.yayin.com.tr:4312/stream
 #EXTINF:-1 tvg-id="r-tgrt-fm" group-title="RADYO",TGRT FM
