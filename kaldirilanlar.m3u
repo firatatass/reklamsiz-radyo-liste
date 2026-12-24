@@ -193,3 +193,15 @@ http://streaming.radionomy.com/jamendolounge
 https://edge2.taksimbilisim.com/kardelentv/bant1/chunks.m3u8?
 #EXTINF:-1 tvg-id="t-f-sinema" group-title="SİNEMA KANALLARI" liste="tv" kaldirilma="2026-12-24" calisti="",F SİNEMA
 https://btc.zemmedya.online/hls/yayin/index.m3u8
+#EXTINF:-1 tvg-id="r-brt-bayrak-fm" group-title="RADYO" liste="radyo" kaldirilma="2026-12-24" calisti="",Brt Bayrak FM
+http://sc.brtk.net:8000
+#EXTINF:-1 tvg-id="r-brt-bayrak-int" group-title="RADYO" liste="radyo" kaldirilma="2026-12-24" calisti="",Brt Bayrak İnt
+http://sc.brtk.net:8004/
+#EXTINF:-1 tvg-id="r-brt-bayrak-klasik" group-title="RADYO" liste="radyo" kaldirilma="2026-12-24" calisti="",Brt Bayrak Klasik
+http://sc.brtk.net:8006/
+#EXTINF:-1 tvg-id="r-brt-bayrak-radyo-haber" group-title="RADYO" liste="radyo" kaldirilma="2026-12-24" calisti="",Brt Bayrak Radyo Haber
+http://sc.brtk.net:8008/
+#EXTINF:-1 tvg-id="r-brt-bayrak-radyosu" group-title="RADYO" liste="radyo" kaldirilma="2026-12-24" calisti="",Brt Bayrak Radyosu
+http://sc.brtk.net:8002/
+#EXTINF:-1 tvg-id="r-brt-bayrak-turk-muzigi" group-title="RADYO" liste="radyo" kaldirilma="2026-12-24" calisti="",Brt Bayrak Türk Müziği
+http://sc.brtk.net:8010/

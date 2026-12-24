@@ -169,18 +169,6 @@ http://25633.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC
 https://anadolu.liderhost.com.tr/8166/stream
 #EXTINF:-1 tvg-id="r-box-uk" group-title="RADYO",Box UK
 https://boxstream.danceradiouk.com/stream
-#EXTINF:-1 tvg-id="r-brt-bayrak-fm" group-title="RADYO",Brt Bayrak FM
-http://sc.brtk.net:8000
-#EXTINF:-1 tvg-id="r-brt-bayrak-int" group-title="RADYO",Brt Bayrak İnt
-http://sc.brtk.net:8004/
-#EXTINF:-1 tvg-id="r-brt-bayrak-klasik" group-title="RADYO",Brt Bayrak Klasik
-http://sc.brtk.net:8006/
-#EXTINF:-1 tvg-id="r-brt-bayrak-radyo-haber" group-title="RADYO",Brt Bayrak Radyo Haber
-http://sc.brtk.net:8008/
-#EXTINF:-1 tvg-id="r-brt-bayrak-radyosu" group-title="RADYO",Brt Bayrak Radyosu
-http://sc.brtk.net:8002/
-#EXTINF:-1 tvg-id="r-brt-bayrak-turk-muzigi" group-title="RADYO",Brt Bayrak Türk Müziği
-http://sc.brtk.net:8010/
 #EXTINF:-1 tvg-id="r-bursa-fm" group-title="RADYO",Bursa FM
 https://radyo.yayin.com.tr:1055/
 #EXTINF:-1 tvg-id="r-bursa-gul-fm" group-title="RADYO",Bursa Gül FM
