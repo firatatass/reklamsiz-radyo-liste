@@ -164,7 +164,7 @@ https://live.euromediacenter.com/brukselturk/index.m3u8
 #EXTINF:-1 tvg-id="t-gurbet-24-tv" tvg-logo="https://www.gurbet24.com/images/logoyen.png" group-title="AVRUPA KANALLARI",GURBET 24 TV
 https://cdn-gurbet24.yayin.com.tr/gurbet24/gurbet24/chunklist_w1998469160.m3u8
 #EXTINF:-1 tvg-id="t-mk-turk" tvg-logo="https://i.hizliresim.com/2j5jf3wv.png" group-title="AVRUPA KANALLARI",MK TÜRK
-https://live.euromediacenter.com/mkturk/tracks-v1a1/mono.m3u8
+https://live.euromediacenter.com/mkturk/index.m3u8
 #EXTINF:-1 tvg-id="t-fortuna-tv" tvg-logo="https://i.postimg.cc/QdtBtvWb/37975749-ico.png" group-title="AVRUPA KANALLARI",FORTUNA TV
 https://edge2.taksimbilisim.com/ftvturk/bant1/chunks.m3u8
 #EXTINF:-1 tvg-id="t-mc-eu" tvg-logo="https://i.postimg.cc/TYHY10N1/unnamed-removebg-preview-(1).png" group-title="AVRUPA KANALLARI",MC EU
@@ -174,7 +174,7 @@ https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 #EXTINF:-1 tvg-id="t-kanal-15" tvg-logo="https://kanal15.com.tr/assets/logo-D_1WVj9x.png" group-title="YEREL KANALLAR",KANAL 15
 https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/chunks.m3u8
 #EXTINF:-1 tvg-id="t-kanal-19" tvg-logo="https://i.postimg.cc/J44Jmqkh/images-removebg-preview-(2).png" group-title="YEREL KANALLAR",KANAL 19
-https://live.euromediacenter.com/kanal19/tracks-v1a1/mono.m3u8
+https://live.euromediacenter.com/kanal19/index.m3u8
 #EXTINF:-1 tvg-id="t-kanal-23" tvg-logo="https://izmottvsc20.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250602/45/2121305491855eb9542c_op_0_XL.webp" group-title="YEREL KANALLAR",KANAL 23
 https://cdn-kanal23.yayin.com.tr/kanal23/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="t-kanal-26" tvg-logo="https://i.postimg.cc/Y9ktZs0m/Kanal26-Logo2012-removebg-preview.png" group-title="YEREL KANALLAR",KANAL 26
@@ -182,7 +182,7 @@ https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/chunks.m3u8
 #EXTINF:-1 tvg-id="t-kanal-32" tvg-logo="https://www.kanal32.com.tr/images/site/logopng-141454-20240429.png" group-title="YEREL KANALLAR",KANAL 32
 https://edge2.taksimbilisim.com/kanal32/bant1/chunks.m3u8
 #EXTINF:-1 tvg-id="t-kanal-34" tvg-logo="https://kanal34.com/wp-content/uploads/2023/08/resim.png" group-title="YEREL KANALLAR",KANAL 34
-http://live.euromediacenter.com/kanal34/tracks-v1a1/mono.m3u8
+https://live.euromediacenter.com/kanal34/index.m3u8
 #EXTINF:-1 tvg-id="t-kanal-53" tvg-logo="https://aktifiptv.com/kanal53.png" group-title="YEREL KANALLAR",KANAL 53
 https://kanal53.ozelip.com:3448/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="t-kanal-58" tvg-logo="https://kanal58.com.tr/assets/images/logo/33808logo.png" group-title="YEREL KANALLAR",KANAL 58
@@ -208,7 +208,7 @@ https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/chunks.m3
 #EXTINF:-1 tvg-id="t-kanal-ada" tvg-logo="https://i.postimg.cc/3NyNT87s/In-Shot-20260119-160916083.png" group-title="YEREL KANALLAR",KANAL ADA
 http://ip252.ozelip.com:28008/kanalada/kanalada/sec-f5-v1-a1.m3u8
 #EXTINF:-1 tvg-id="t-kanal-ozgun" tvg-logo="https://ozgunmedyaajansi.com.tr/wp-content/uploads/2026/04/KANALOZGUNTV-LOGO.png" group-title="YEREL KANALLAR",KANAL ÖZGÜN
-https://live.euromediacenter.com/kanalozguntv/tracks-v1a1/mono.m3u8
+https://live.euromediacenter.com/kanalozguntv/index.m3u8
 #EXTINF:-1 tvg-id="t-bir-tv" tvg-logo="https://birtv.tv/assets/upload/637f83951df60.png.webp" group-title="YEREL KANALLAR",BİR TV
 https://edge2.taksimbilisim.com/birtv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-id="t-yeni-kocaeli-tv" tvg-logo="https://i.postimg.cc/sfT3HKrf/images-removebg-preview-(4).png" group-title="YEREL KANALLAR",YENİ KOCAELİ TV
@@ -276,7 +276,7 @@ https://edge2.taksimbilisim.com/iceltv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-id="t-channel-6tv" tvg-logo="https://i.postimg.cc/t40wBVY1/38335749-ico.png" group-title="YEREL KANALLAR",CHANNEL 6TV
 https://cdn4.yayin.com.tr/channel6tv/index.m3u8
 #EXTINF:-1 tvg-id="t-on-medya" tvg-logo="https://i.postimg.cc/nryRS6cF/logo-1685625305-33.png" group-title="YEREL KANALLAR",ON MEDYA
-https://yayin11.sunucuodasi.com/hls/mtv/live.m3u8
+https://onmedyalive.metmarbilisim.com/hls/mtv/live.m3u8
 #EXTINF:-1 tvg-id="t-sercem-tv" tvg-logo="https://i.postimg.cc/yY9s6KRZ/images-removebg-preview-(5).png" group-title="YEREL KANALLAR",SERCEM TV
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="t-ruha-tv" tvg-logo="https://i.postimg.cc/q7BTGC59/38652040-ico.png" group-title="YEREL KANALLAR",RUHA TV
@@ -299,8 +299,6 @@ https://panel.5gtvhosting.com:2020/hls/karadeniztv/karadeniztv.m3u8
 https://live.euromediacenter.com/tvmor/index.m3u8
 #EXTINF:-1 tvg-id="t-kon-tv" group-title="YEREL KANALLAR",KON TV
 https://canli.kontv.com.tr/live/kontv.m3u8
-#EXTINF:-1 tvg-id="t-kardelen-tv" tvg-logo="https://i.postimg.cc/3RwxcCtT/unnamed-removebg-preview-(1).png" group-title="YEREL KANALLAR",KARDELEN TV
-https://edge2.taksimbilisim.com/kardelentv/bant1/chunks.m3u8?
 #EXTINF:-1 tvg-id="t-kanal-33" tvg-logo="https://www.kanal33.com.tr/images/logok.png" group-title="YEREL KANALLAR",KANAL 33
 https://edge2.taksimbilisim.com/kanal33/bant1/chunks.m3u8
 #EXTINF:-1 tvg-id="t-atv-alanya" tvg-logo="https://alanyatelevizyonucomtr.teimg.com/alanyatelevizyonu-com-tr/uploads/2023/11/a-t-v-l-o-g-o-1.svg" group-title="YEREL KANALLAR",ATV ALANYA
@@ -386,7 +384,7 @@ https://ritimtv.ozelip.com:3632/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="t-finest-tv" tvg-logo="https://i.postimg.cc/V68NjzjJ/s273848g.png" group-title="MÜZİK KANALLARI",FİNEST TV
 http://media.finest.tv/hls/live.m3u8
 #EXTINF:-1 tvg-id="t-ezgi-tv" tvg-logo="https://i.postimg.cc/sx1c5JhM/In-Shot-20260309-113739867.png" group-title="MÜZİK KANALLARI",EZGİ TV
-https://live.euromediacenter.com/ezgitv/tracks-v1a1/mono.m3u8
+https://live.euromediacenter.com/ezgitv/index.m3u8
 #EXTINF:-1 tvg-id="t-super-tv" tvg-logo="https://i.postimg.cc/bNnv6d6Q/38883719-ico.png" group-title="MÜZİK KANALLARI",SUPER TV
 http://iptv.supertv.ro:8000/play/a001/index.m3u8
 #EXTINF:-1 tvg-id="t-televole-tv" tvg-logo="https://r.resimlink.com/aSpDT9u.png" group-title="MÜZİK KANALLARI",TELEVOLE TV
@@ -398,7 +396,7 @@ https://ekintv.net/hls/ekintv.m3u8
 #EXTINF:-1 tvg-id="t-number1-turk" group-title="MÜZİK KANALLARI",NR1 TÜRK
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/chunklist.m3u8
 #EXTINF:-1 tvg-id="t-fashion-world" group-title="MÜZİK KANALLARI",FASHION WORLD
-https://live.euromediacenter.com/fashionworld/tracks-v1a1/mono.m3u8
+https://live.euromediacenter.com/fashionworld/index.m3u8
 #EXTINF:-1 tvg-id="t-f-muzik" group-title="MÜZİK KANALLARI",F MÜZİK
 https://stream41.radyotelekom.com.tr/stream/m3u8/1632c450b50fcb279d0b3cba7aa547f0/1632c450b50fcb279d0b3cba7aa547f0.m3u8
 #EXTINF:-1 tvg-id="t-vrt" tvg-logo="https://i.postimg.cc/FzMMdGHy/In-Shot-20251120-194024645.png" group-title="MÜZİK KANALLARI",VRT
@@ -511,5 +509,3 @@ https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="t-film-screen" group-title="SİNEMA KANALLARI",FILM SCREEN
 https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
-#EXTINF:-1 tvg-id="t-f-sinema" group-title="SİNEMA KANALLARI",F SİNEMA
-https://btc.zemmedya.online/hls/yayin/index.m3u8

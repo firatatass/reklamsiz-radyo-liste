@@ -118,7 +118,7 @@ https://radyo.yayin.com.tr:5136/stream
 #EXTINF:-1 tvg-id="r-azadi-fm" group-title="RADYO",Azadi FM
 https://amed.ozelip.com/8040/;
 #EXTINF:-1 tvg-id="r-baba-radyo" group-title="RADYO",Baba Radyo
-http://37.247.100.100/best/babaradyo.stream/playlist.m3u8
+https://ssldyg.radyotvonline.com/best/babaradyo.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="r-baby-joy" group-title="RADYO",Baby Joy
 https://playerservices.streamtheworld.com/api/livestream-redirect/SC009_SO1AAC.aac
 #EXTINF:-1 tvg-id="r-babyland" group-title="RADYO",Babyland
@@ -140,7 +140,7 @@ https://ssl120.radyotelekom.com.tr/8106/stream
 #EXTINF:-1 tvg-id="r-bayram-fm" group-title="RADYO",Bayram FM
 https://sslyayin.netyayin.net/3442/stream
 #EXTINF:-1 tvg-id="r-best-fm" group-title="RADYO",Best FM
-http://37.247.100.100/best/bestfm.stream/playlist.m3u8
+https://ssldyg.radyotvonline.com/best/bestfm.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="r-best-hit" group-title="RADYO",Best Hit
 https://wowza3.radyotvonline.com/best/bestteen.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="r-best-kina" group-title="RADYO",Best Kına
@@ -918,7 +918,7 @@ https://live.radyositesihazir.com/8088/stream
 #EXTINF:-1 tvg-id="r-radyo-akdeniz-antalya" group-title="RADYO",Radyo Akdeniz Antalya
 https://yayin.radyoakdeniz.com/9470/stream?
 #EXTINF:-1 tvg-id="r-radyo-akustikland" group-title="RADYO",Radyo Akustikland
-https://moondigitaledge.radyotvonline.net/akustikland/playlist.m3u8
+https://stream.radyotvonline.net/hls/play/radyoland_akustikland.m3u8
 #EXTINF:-1 tvg-id="r-radyo-alaturka" group-title="RADYO",Radyo Alaturka
 https://yayin.jumboserver.net:9100/stream
 #EXTINF:-1 tvg-id="r-radyo-alis" group-title="RADYO",Radyo Alis
@@ -973,8 +973,6 @@ https://moondigitaledge2.radyotvonline.net/radyod/playlist.m3u8
 https://radyodejavu.80.yayin.com.tr/;
 #EXTINF:-1 tvg-id="r-radyo-davet" group-title="RADYO",Radyo Davet
 http://stream.radiojar.com/ggu0fd6qu2wtv.mp3
-#EXTINF:-1 tvg-id="r-radyo-delta" group-title="RADYO",Radyo Delta
-https://anadolu.liderhost.com.tr:10954/;
 #EXTINF:-1 tvg-id="r-radyo-dingil" group-title="RADYO",Radyo Dingil
 https://live.sinirsizhost.com.tr/8056/;
 #EXTINF:-1 tvg-id="r-radyo-dogubayazit-fm" group-title="RADYO",Radyo Doğubayazıt FM
@@ -1154,7 +1152,7 @@ http://yayin1.yayindakiler.com:3002/;
 #EXTINF:-1 tvg-id="r-radyo-musiki" group-title="RADYO",Radyo Musiki
 http://dijimedya.radyotvonline.net/radyomusiki
 #EXTINF:-1 tvg-id="r-radyo-muzeyyen" group-title="RADYO",Radyo Müzeyyen
-https://moondigitaledge.radyotvonline.net/muzeyyen/playlist.m3u8
+https://stream.radyotvonline.net/hls/play/radyoland_muzeyyen.m3u8
 #EXTINF:-1 tvg-id="r-radyo-nabiz" group-title="RADYO",Radyo Nabız
 https://radyo.yayindakiler.com:8030/stream
 #EXTINF:-1 tvg-id="r-radyo-nebi" group-title="RADYO",Radyo Nebi
@@ -1353,8 +1351,6 @@ http://37.247.98.8/stream/166/
 https://yayin.radyoarabesk.com.tr:8000/stream
 #EXTINF:-1 tvg-id="r-s1lhouttel-ankara-havalari" group-title="RADYO",S1lhouttel- Ankara Havaları
 http://37.247.98.8/stream/30/
-#EXTINF:-1 tvg-id="r-sakarya-radyo-net" group-title="RADYO",Sakarya Radyo Net
-http://streaming.radionomy.com/jamendolounge
 #EXTINF:-1 tvg-id="r-sancak-fm" group-title="RADYO",Sancak FM
 https://radyo.yayin.com.tr:4058/
 #EXTINF:-1 tvg-id="r-secil-fm" group-title="RADYO",Seçil FM
@@ -1366,7 +1362,7 @@ http://radyosembol.ozelip.com:8022/;
 #EXTINF:-1 tvg-id="r-sentepe-fm" group-title="RADYO",Sentepe FM
 https://ankara.ozelip.com/8004/stream
 #EXTINF:-1 tvg-id="r-serhat-fm" group-title="RADYO",Serhat FM
-http://yayin.serhatfm.com:9150/stream
+https://yayin2.serhatfm.com/stream
 #EXTINF:-1 tvg-id="r-ses-fm" group-title="RADYO",Ses FM
 https://yayin.sesfm.com.tr:8090/stream
 #EXTINF:-1 tvg-id="r-sesli-mobil-fm" group-title="RADYO",Sesli Mobil FM
