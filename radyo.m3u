@@ -363,6 +363,8 @@ https://anadolu.liderhost.com.tr/8090/;
 http://dijimedya.radyotvonline.net/gncradyo
 #EXTINF:-1 tvg-id="r-genc-radyo-konya" group-title="RADYO",Genç Radyo Konya
 http://yayin.turkhosted.com:6030/;
+#EXTINF:-1 tvg-id="r-genc-ses-fm" group-title="RADYO",Genç Ses FM
+https://stream.turkiyeradyolari.com:8008/stream
 #EXTINF:-1 tvg-id="r-general-fm" group-title="RADYO",General FM
 https://anadolu.liderhost.com.tr:10886/;
 #EXTINF:-1 tvg-id="r-gercek-radyo" group-title="RADYO",Gerçek Radyo
