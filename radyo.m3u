@@ -6,7 +6,7 @@ https://radyo24.radyotvonline.net/radyo24
 #EXTINF:-1 tvg-id="r-90-lar" group-title="RADYO",90'lar
 http://37.247.98.8/stream/166/
 #EXTINF:-1 tvg-id="r-90-lar-pop" group-title="RADYO",90'lar Pop
-https://moondigitaledge.radyotvonline.net/radyolanddoksanlar/playlist.m3u8
+https://stream.radyotvonline.net/hls/play/radyoland_90_lar.m3u8
 #EXTINF:-1 tvg-id="r-abdulbasit-abdulsamad" group-title="RADYO",Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
 #EXTINF:-1 tvg-id="r-adana-radyo-deva" group-title="RADYO",Adana Radyo Deva
@@ -122,7 +122,7 @@ https://ssldyg.radyotvonline.com/best/babaradyo.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="r-baby-joy" group-title="RADYO",Baby Joy
 https://playerservices.streamtheworld.com/api/livestream-redirect/SC009_SO1AAC.aac
 #EXTINF:-1 tvg-id="r-babyland" group-title="RADYO",Babyland
-https://moondigitaledge.radyotvonline.net/babyland/playlist.m3u8
+https://stream.radyotvonline.net/hls/play/radyoland_babyland.m3u8
 #EXTINF:-1 tvg-id="r-banko-fm" group-title="RADYO",Banko FM
 http://yayin.netradyom.com:9910/RADYOBANKO
 #EXTINF:-1 tvg-id="r-baris-fm-103-2" group-title="RADYO",Barış FM 103.2
@@ -196,7 +196,7 @@ https://anadolu.liderhost.com.tr/8170/stream
 #EXTINF:-1 tvg-id="r-cgtn-turk-radyo" group-title="RADYO",CGTN Türk Radyo
 https://criturk.radyotvonline.net/
 #EXTINF:-1 tvg-id="r-classicland" group-title="RADYO",Classicland
-https://moondigitaledge.radyotvonline.net/classicland/playlist.m3u8
+https://stream.radyotvonline.net/hls/play/radyoland_classicland.m3u8
 #EXTINF:-1 tvg-id="r-cnn-turk" group-title="RADYO",CNN Türk
 https://moondigitaledge2.radyotvonline.net/cnnturk/playlist.m3u8
 #EXTINF:-1 tvg-id="r-camlica-fm" group-title="RADYO",Çamlıca FM
@@ -250,7 +250,7 @@ http://channels.dinamo.fm/sleep-mp3
 #EXTINF:-1 tvg-id="r-dinamo-fm-smog" group-title="RADYO",Dinamo FM Smog
 http://channels.dinamo.fm/smog-mp3
 #EXTINF:-1 tvg-id="r-discoland" group-title="RADYO",Discoland
-https://moondigitaledge.radyotvonline.net/discoland/playlist.m3u8
+https://stream.radyotvonline.net/hls/play/radyoland_discoland.m3u8
 #EXTINF:-1 tvg-id="r-diyanet-kuran-radyo" group-title="RADYO",Diyanet Kuran Radyo
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="r-diyanet-radyo" group-title="RADYO",Diyanet Radyo
@@ -260,7 +260,7 @@ https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c152
 #EXTINF:-1 tvg-id="r-diyarbakir-dogan-21-fm" group-title="RADYO",Diyarbakır Doğan 21 FM
 http://yayin1.yayindakiler.com:3024/;
 #EXTINF:-1 tvg-id="r-doksanlar-turkce-pop" group-title="RADYO",Doksanlar Türkçe Pop
-https://moondigitaledge.radyotvonline.net/radyolanddoksanlar/playlist.m3u8
+https://stream.radyotvonline.net/hls/play/radyoland_90_lar.m3u8
 #EXTINF:-1 tvg-id="r-dost-fm-ankara" group-title="RADYO",Dost FM Ankara
 http://yayin.dostfm.com:8920/;
 #EXTINF:-1 tvg-id="r-dost-fm-hatay" group-title="RADYO",Dost FM Hatay
@@ -272,7 +272,7 @@ https://stream.dodo.radio/dunyadansesler
 #EXTINF:-1 tvg-id="r-duy-fm" group-title="RADYO",Duy FM
 https://anadolu.liderhost.com.tr:10963/;
 #EXTINF:-1 tvg-id="r-easyland" group-title="RADYO",Easyland
-https://moondigitaledge.radyotvonline.net/easyland/playlist.m3u8
+https://stream.radyotvonline.net/hls/play/radyoland_easyland.m3u8
 #EXTINF:-1 tvg-id="r-efsane-4-lu" group-title="RADYO",Efsane 4'lü
 http://37.247.98.8/stream/19/
 #EXTINF:-1 tvg-id="r-ege-havalari" group-title="RADYO",Ege Havaları
@@ -346,7 +346,7 @@ http://yayin.yayindakiler.com:6191/;
 #EXTINF:-1 tvg-id="r-gap-fm" group-title="RADYO",Gap FM
 https://anadolu.liderhost.com.tr:10891/;
 #EXTINF:-1 tvg-id="r-garaj-radyo" group-title="RADYO",Garaj Radyo
-https://moondigitaledge.radyotvonline.net/garajradyo/playlist.m3u8
+https://stream.radyotvonline.net/hls/play/radyoland_garaj.m3u8
 #EXTINF:-1 tvg-id="r-gaziantep-radyo-kilim" group-title="RADYO",Gaziantep Radyo Kilim
 http://yayin.netyayin.net:2727/;
 #EXTINF:-1 tvg-id="r-gebze-fm" group-title="RADYO",Gebze FM
@@ -392,7 +392,7 @@ http://yayin1.canliyayin.org:8700/;*.mp3
 #EXTINF:-1 tvg-id="r-greatest-hits-of-all-time" group-title="RADYO",Greatest Hits of All Time
 https://playerservices.streamtheworld.com/api/livestream-redirect/GHOAT_EN128AAC.aac
 #EXTINF:-1 tvg-id="r-greekland" group-title="RADYO",Greekland
-https://moondigitaledge.radyotvonline.net/greekland/playlist.m3u8
+https://stream.radyotvonline.net/hls/play/radyoland_greekland.m3u8
 #EXTINF:-1 tvg-id="r-gundi-fm" group-title="RADYO",Gundi FM
 http://gundifm.ozelip.com:7830/;
 #EXTINF:-1 tvg-id="r-gurbetci-radyo" group-title="RADYO",Gurbetçi Radyo
@@ -440,7 +440,7 @@ https://stream.zeno.fm/xfdc36hmyk8uv
 #EXTINF:-1 tvg-id="r-hos-mix" group-title="RADYO",Hos Mix
 https://anadolu.liderhost.com.tr:10871/;
 #EXTINF:-1 tvg-id="r-houseland" group-title="RADYO",Houseland
-https://moondigitaledge.radyotvonline.net/houseland/playlist.m3u8
+https://stream.radyotvonline.net/hls/play/radyoland_houseland.m3u8
 #EXTINF:-1 tvg-id="r-igdir-fm" group-title="RADYO",Iğdır FM
 http://yayin2.yayindakiler.com:4158/;
 #EXTINF:-1 tvg-id="r-ihya-fm" group-title="RADYO",İhya FM
@@ -523,6 +523,8 @@ https://anadolu.liderhost.com.tr:10906/;
 https://anadolu.liderhost.com.tr/8164/stream
 #EXTINF:-1 tvg-id="r-keskin-fm" group-title="RADYO",Keskin FM
 http://www.keskinfm.com:1021/;
+#EXTINF:-1 tvg-id="r-keyf-fm" group-title="RADYO",Keyf FM
+https://streamtr.turkiyeradyolari.com/15188/;
 #EXTINF:-1 tvg-id="r-kiss-speed-up" group-title="RADYO",Kiss Speed Up
 https://dijimedya.radyotvonline.net/speedup
 #EXTINF:-1 tvg-id="r-kissturk" group-title="RADYO",KissTürk
@@ -746,7 +748,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/SC002_SO1AAC.a
 #EXTINF:-1 tvg-id="r-pop-home" group-title="RADYO",Pop Home
 http://37.247.98.8/stream/21/
 #EXTINF:-1 tvg-id="r-pop-land" group-title="RADYO",Pop Land
-https://moondigitaledge.radyotvonline.net/popland/playlist.m3u8
+https://stream.radyotvonline.net/hls/play/radyoland_popland.m3u8
 #EXTINF:-1 tvg-id="r-pop-tr" group-title="RADYO",Pop TR
 https://playerservices.streamtheworld.com/api/livestream-redirect/POP_TR128AAC.aac
 #EXTINF:-1 tvg-id="r-populer-fm" group-title="RADYO",Popüler FM

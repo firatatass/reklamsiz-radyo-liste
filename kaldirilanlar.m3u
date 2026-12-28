@@ -157,8 +157,6 @@ https://edizfm.ozelip.com/8030/stream
 http://160.75.86.29:8088/stream/5/
 #EXTINF:-1 tvg-id="r-itu-radyosu-rock" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",İTÜ Radyosu Rock
 http://160.75.86.29:8088/stream/1/
-#EXTINF:-1 tvg-id="r-keyf-fm" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="2026-12-27",Keyf FM
-https://streamtr.turkiyeradyolari.com/15188/;
 #EXTINF:-1 tvg-id="r-malatya-internet-fm" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Malatya İnternet FM
 https://radyo1.radyo-dinle.tc:7033/;
 #EXTINF:-1 tvg-id="r-pazarcik-fm" group-title="RADYO" liste="radyo" kaldirilma="2026-12-15" calisti="",Pazarcık FM
@@ -201,3 +199,7 @@ http://sc.brtk.net:8008/
 http://sc.brtk.net:8002/
 #EXTINF:-1 tvg-id="r-brt-bayrak-turk-muzigi" group-title="RADYO" liste="radyo" kaldirilma="2026-12-24" calisti="",Brt Bayrak Türk Müziği
 http://sc.brtk.net:8010/
+#EXTINF:-1 tvg-id="t-bir-tv" tvg-logo="https://birtv.tv/assets/upload/637f83951df60.png.webp" group-title="YEREL KANALLAR" liste="tv" kaldirilma="2026-12-29" calisti="",BİR TV
+https://edge2.taksimbilisim.com/birtv/bant1/chunks.m3u8
+#EXTINF:-1 tvg-id="t-semerkand-tv" tvg-logo="https://www.semerkandtv.com.tr/Content/img/logo.png" group-title="DİNİ KANALLAR" liste="tv" kaldirilma="2026-12-29" calisti="",SEMERKAND TV
+https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8

@@ -209,8 +209,6 @@ https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/chunks.m3
 http://ip252.ozelip.com:28008/kanalada/kanalada/sec-f5-v1-a1.m3u8
 #EXTINF:-1 tvg-id="t-kanal-ozgun" tvg-logo="https://ozgunmedyaajansi.com.tr/wp-content/uploads/2026/04/KANALOZGUNTV-LOGO.png" group-title="YEREL KANALLAR",KANAL ÖZGÜN
 https://live.euromediacenter.com/kanalozguntv/index.m3u8
-#EXTINF:-1 tvg-id="t-bir-tv" tvg-logo="https://birtv.tv/assets/upload/637f83951df60.png.webp" group-title="YEREL KANALLAR",BİR TV
-https://edge2.taksimbilisim.com/birtv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-id="t-yeni-kocaeli-tv" tvg-logo="https://i.postimg.cc/sfT3HKrf/images-removebg-preview-(4).png" group-title="YEREL KANALLAR",YENİ KOCAELİ TV
 https://edge1.taksimbilisim.com/kocaelitv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-id="t-cem-tv" tvg-logo="https://i.postimg.cc/kXDq08Jj/Cem-TV-logo.png" group-title="YEREL KANALLAR",CEM TV
@@ -386,7 +384,7 @@ http://media.finest.tv/hls/live.m3u8
 #EXTINF:-1 tvg-id="t-ezgi-tv" tvg-logo="https://i.postimg.cc/sx1c5JhM/In-Shot-20260309-113739867.png" group-title="MÜZİK KANALLARI",EZGİ TV
 https://live.euromediacenter.com/ezgitv/index.m3u8
 #EXTINF:-1 tvg-id="t-super-tv" tvg-logo="https://i.postimg.cc/bNnv6d6Q/38883719-ico.png" group-title="MÜZİK KANALLARI",SUPER TV
-http://iptv.supertv.ro:8000/play/a001/index.m3u8
+https://cdn.streamnet.pro/live/supertv/playlist.m3u8
 #EXTINF:-1 tvg-id="t-televole-tv" tvg-logo="https://r.resimlink.com/aSpDT9u.png" group-title="MÜZİK KANALLARI",TELEVOLE TV
 https://host.onlineradyotv.net:8081/televolemagazin/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="t-nr1-damar" tvg-logo="https://i.imgur.com/rYtbAGZ.png" group-title="MÜZİK KANALLARI",NR1 DAMAR
@@ -419,8 +417,6 @@ http://185.70.97.8:8096/bysid/51204
 https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/chunks.m3u8
 #EXTINF:-1 tvg-id="t-diyanet-tv" tvg-logo="https://www.diyanet.tv/Diyanet-Theme/images/logo.png" group-title="DİNİ KANALLAR",DİYANET TV
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/mt_0.m3u8
-#EXTINF:-1 tvg-id="t-semerkand-tv" tvg-logo="https://www.semerkandtv.com.tr/Content/img/logo.png" group-title="DİNİ KANALLAR",SEMERKAND TV
-https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="t-dost-tv" tvg-logo="https://dosttv.com/wp-content/uploads/2022/02/dost_logo.png" group-title="DİNİ KANALLAR",DOST TV
 https://dost.stream.emsal.im/tv/live.m3u8
 #EXTINF:-1 tvg-id="t-lalegul-tv" tvg-logo="https://i.postimg.cc/YqVRjZ7D/Lalegullogo.png" group-title="DİNİ KANALLAR",LALEGÜL TV
