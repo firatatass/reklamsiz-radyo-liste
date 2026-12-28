@@ -303,6 +303,8 @@ https://edge2.taksimbilisim.com/kanal33/bant1/chunks.m3u8
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/chunklist_w116897790.m3u8
 #EXTINF:-1 tvg-id="t-koza-tv" group-title="YEREL KANALLAR",KOZA TV
 https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8
+#EXTINF:-1 tvg-id="t-kardelen-tv" tvg-logo="https://i.postimg.cc/3RwxcCtT/unnamed-removebg-preview-(1).png" group-title="YEREL KANALLAR",KARDELEN TV
+https://edge2.taksimbilisim.com/kardelentv/bant1/chunks.m3u8?
 #EXTINF:-1 tvg-id="t-trt-cocuk" tvg-logo="https://i.postimg.cc/Bv7dc7Df/TRT-Cocuk-logo-(2021)-svg.webp" group-title="ÇOCUK KANALLARI",TRT ÇOCUK
 https://tv-trtcocuk.medya.trt.com.tr/master_360.m3u8
 #EXTINF:-1 tvg-id="t-trt-diyanet-cocuk" tvg-logo="https://i.postimg.cc/1tL2bgJJ/TRT-Diyanet-Cocuk-logo-svg.webp" group-title="ÇOCUK KANALLARI",TRT DİYANET ÇOCUK

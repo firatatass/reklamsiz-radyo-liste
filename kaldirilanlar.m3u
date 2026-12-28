@@ -183,8 +183,6 @@ http://radyomgm.canliyayinda.com/;
 https://anadolu.liderhost.com.tr:10954/;
 #EXTINF:-1 tvg-id="r-sakarya-radyo-net" group-title="RADYO" liste="radyo" kaldirilma="2026-12-24" calisti="",Sakarya Radyo Net
 http://streaming.radionomy.com/jamendolounge
-#EXTINF:-1 tvg-id="t-kardelen-tv" tvg-logo="https://i.postimg.cc/3RwxcCtT/unnamed-removebg-preview-(1).png" group-title="YEREL KANALLAR" liste="tv" kaldirilma="2026-12-24" calisti="",KARDELEN TV
-https://edge2.taksimbilisim.com/kardelentv/bant1/chunks.m3u8?
 #EXTINF:-1 tvg-id="t-f-sinema" group-title="SİNEMA KANALLARI" liste="tv" kaldirilma="2026-12-24" calisti="",F SİNEMA
 https://btc.zemmedya.online/hls/yayin/index.m3u8
 #EXTINF:-1 tvg-id="r-brt-bayrak-fm" group-title="RADYO" liste="radyo" kaldirilma="2026-12-24" calisti="",Brt Bayrak FM
