@@ -123,6 +123,8 @@ https://ssldyg.radyotvonline.com/best/babaradyo.stream/playlist.m3u8
 https://playerservices.streamtheworld.com/api/livestream-redirect/SC009_SO1AAC.aac
 #EXTINF:-1 tvg-id="r-babyland" group-title="RADYO",Babyland
 https://stream.radyotvonline.net/hls/play/radyoland_babyland.m3u8
+#EXTINF:-1 tvg-id="r-bandirma-radyosu" group-title="RADYO",Bandırma Radyosu
+https://anadolu.liderhost.com.tr/9010/stream
 #EXTINF:-1 tvg-id="r-banko-fm" group-title="RADYO",Banko FM
 http://yayin.netradyom.com:9910/RADYOBANKO
 #EXTINF:-1 tvg-id="r-baris-fm-103-2" group-title="RADYO",Barış FM 103.2
@@ -493,6 +495,8 @@ http://193.255.97.57/;
 https://radyoserver1.okeylisans.com/8044/stream
 #EXTINF:-1 tvg-id="r-kapadokya-fm" group-title="RADYO",Kapadokya FM
 https://stream.turkiyeradyolari.com/9348/stream
+#EXTINF:-1 tvg-id="r-kaptan-kosku-fm" group-title="RADYO",Kaptan Köşkü FM
+https://radyo1.radyo-dinle.tc:8042/stream
 #EXTINF:-1 tvg-id="r-karacabey-fm" group-title="RADYO",Karacabey FM
 https://radyob.ozelip.com.tr/8042/stream
 #EXTINF:-1 tvg-id="r-karadeniz-akustik" group-title="RADYO",Karadeniz Akustik
@@ -959,6 +963,8 @@ https://radyo.yayindakiler.com:8006/stream.mp3
 http://yayin2.yayindakiler.com:4174/;
 #EXTINF:-1 tvg-id="r-radyo-cagdas" group-title="RADYO",Radyo Çağdaş
 https://icecast.netmedya.net/radyocagdas
+#EXTINF:-1 tvg-id="r-radyo-cesni" group-title="RADYO",Radyo Çeşni
+https://anadolu.liderhost.com.tr:10874/;
 #EXTINF:-1 tvg-id="r-radyo-d" group-title="RADYO",Radyo D
 https://moondigitaledge2.radyotvonline.net/radyod/playlist.m3u8
 #EXTINF:-1 tvg-id="r-radyo-dejavu" group-title="RADYO",Radyo Dejavu
@@ -1297,6 +1303,8 @@ https://ssldyg.radyotvonline.com/pozitif/smil:voyage.smil/playlist.m3u8
 http://live4.radyotvonline.com:6570/;
 #EXTINF:-1 tvg-id="r-radyo-yaren" group-title="RADYO",Radyo Yaren
 https://sslyayin.radyoyayini.com:7097/stream
+#EXTINF:-1 tvg-id="r-radyo-yeni-taskopru" group-title="RADYO",Radyo Yeni Taşköprü
+https://radyo1.radyo-dinle.tc:7007/;
 #EXTINF:-1 tvg-id="r-radyo-yuksel" group-title="RADYO",Radyo Yüksel
 http://yayin.canliyayin.org:8232/;
 #EXTINF:-1 tvg-id="r-radyo-zergan" group-title="RADYO",Radyo Zergan
