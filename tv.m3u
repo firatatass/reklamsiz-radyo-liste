@@ -433,6 +433,8 @@ https://rtmp.ikratv.com/live/kanal1/v0/index.m3u8
 https://yayin3.haber100.com/kudustvapp/kudustv/playlist.m3u8
 #EXTINF:-1 tvg-id="t-sat7-turk" tvg-logo="https://www.sat7turk.com/images/site/stu-logo.png" group-title="DİNİ KANALLAR",SAT7 TÜRK
 https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/chunks.m3u8
+#EXTINF:-1 tvg-id="t-semerkand-tv" tvg-logo="https://www.semerkandtv.com.tr/Content/img/logo.png" group-title="DİNİ KANALLAR",SEMERKAND TV
+https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="t-brt-1" tvg-logo="https://i.postimg.cc/CLV1gcMQ/38361815-ico.png" group-title="KIBRIS KANALLARI",BRT 1
 https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8
 #EXTINF:-1 tvg-id="t-brt-2" tvg-logo="https://i.postimg.cc/7ZKYSD3n/38361818-ico.png" group-title="KIBRIS KANALLARI",BRT 2

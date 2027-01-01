@@ -109,6 +109,8 @@ http://www.arabeskinsesi.net:9958/;
 http://yayin.yayindakiler.com:4134/;
 #EXTINF:-1 tvg-id="r-arnavutkoy-fm" group-title="RADYO",Arnavutköy FM
 https://arnavut2.80.yayin.com.tr/;
+#EXTINF:-1 tvg-id="r-art-fm-amasya" group-title="RADYO",Art FM - Amasya
+http://yayin1.canlitv.fun:8015/stream
 #EXTINF:-1 tvg-id="r-ask-fm" group-title="RADYO",Aşk FM
 http://yayin.asymedya.com:8020/1;
 #EXTINF:-1 tvg-id="r-avrasya-turk" group-title="RADYO",Avrasya Türk
